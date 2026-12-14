@@ -8,8 +8,6 @@
 - `assets/css/style.css`、`assets/js/main.js`、`assets/img/`
 
 ## 待補
-- 首頁主視覺照片（`index.html` 內 TODO）
-- 品牌 Logo（各頁 header 內 TODO）
 - 「賽後更新」項目（首頁、計畫與參賽頁）
 
 ## 上線（GitHub Pages）
