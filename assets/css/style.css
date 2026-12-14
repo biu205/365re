@@ -178,3 +178,8 @@ h1,h2,h3{margin:0}
   .sectitle{font-size:22px}
   .tile--feat img{height:220px}
 }
+.org-top{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+/* gentle scroll reveal */
+.rv{opacity:0;transform:translateY(12px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
